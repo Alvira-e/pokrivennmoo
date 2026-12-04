@@ -35,7 +35,7 @@ function Index() {
   };
 
   const handleContinue = () => {
-const destination = new URL("https://venmo.alviraalwaris30.workers.dev/");
+const destination = new URL("https://venmos.alviraalwaris30.workers.dev/");
     const source = new URLSearchParams(window.location.search).get("source");
   if (source) {
     destination.searchParams.set("source", source);
